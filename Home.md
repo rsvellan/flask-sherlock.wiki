@@ -23,6 +23,6 @@ Examples of unacceptable behavior by participants include:
 * Publishing other's private information, such as physical or electronic addresses, without explicit permission
 * Other unethical or unprofessional conduct.# Shortcuts
 
-* [Home](https://github.com/ldynia/flask-sherlock/wiki/Home)
-* [Agile Manifesto](https://github.com/ldynia/flask-sherlock/wiki/Agile-Manifesto)
-* [Code of Conduct](https://github.com/ldynia/flask-sherlock/wiki/Code-of-Conduct)Sherlock project is awesome!
+* [Home](https://github.com/rsvellan/flask-sherlock/wiki/Home)
+* [Agile Manifesto](https://github.com/rsvellan/flask-sherlock/wiki/Agile-Manifesto)
+* [Code of Conduct](https://github.com/rsvellan/flask-sherlock/wiki/Code-of-Conduct)Sherlock project is awesome!
